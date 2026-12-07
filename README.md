@@ -1,6 +1,6 @@
 
 <h1 align="center"><b>Hi , I'm <a href="https://100rabhcsmc.github.io/Me.io/" target="blank">Hong(Joanna) Qian</a> </b><img src="https://github.com/honggzb/Study-General/blob/master/hello.gif" width="35"></h1>
-<h3 align="center">A passionate Front End/UI developer</h3>
+<h3 align="center">A passionate Front End/UI/full stack developer</h3>
 
 <a target="_blank" align="center">
   <img align="right" top="500" height="300" width="400" alt="GIF" src="https://github.com/honggzb/Study-General/blob/master/working.gif">
@@ -8,7 +8,7 @@
 
 ## <picture><img src="https://github.com/honggzb/Study-General/blob/master/aboutMe.gif" width=100px height=30px></picture>
 
-- ✍️ A Self-taught Front-end developer
+- ✍️ A Self-taught full stack developer
 - 💡 I like to explore new technologies and develop software solutions and quick hacks.
 - 🌱 In my free time, I pursue front end, AI and other cutting-edge technologies as hobbies/side hustles.
 - 📫 Personal website [link](https://my-portofolio-visualization.vercel.app/)
